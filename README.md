@@ -5,28 +5,57 @@
 A replacement for the slow, obnoxious control applications that come with most Stream Deck dupes
 </p>
 
-A small offline app that runs LCD key decks directly: the fifine D6, Mirabox and Ajazz decks, Stream Decks and more.
-No account, no telemetry, no vendor software. Unofficial: not made or endorsed by any of these brands.
+Most budget key decks are good hardware stuck with a bad app. MacroKit replaces that app. It talks to the deck directly, so you don't
+need the maker's software at all.
 
-## Needs
+- **No account, no telemetry, no plugin store**
+- **Offline** until you switch something on that needs the internet
+- **One window**: click a key, pick what it does, done
+- **Quick keys**: MacroKit runs at high priority, so keys keep working while a game is busy
 
-- Windows 10 (2004 or newer) or Windows 11, 64-bit
-- A deck from the list below
-- Nothing else: .NET is inside the exe
+**[Download MacroKit](https://github.com/synthezizer/macrokit/releases/latest)** for Windows 10 (2004 or newer) and Windows 11, 64-bit. Free and open source.
 
-## Decks
+## What it does
 
-Only the fifine D6 (USB id 3142:0060) has been tested on real hardware. The others follow published drivers and SDKs, but nobody
-has tried them with MacroKit yet.
+- **Opens things**: apps, websites, files, folders and commands
+- **Controls your PC**: volume, microphone, hotkeys, typing text, screenshots, lock and sleep
+- **Shows things**: clock, timer, cpu and memory use
+- **Spotify**: play, skip, shuffle, volume, and what is playing right on the key
+- **OBS**: go live, record, save clips, switch scenes, mute
+- **Three actions per key**: tap, double tap and hold
+- **Pages** that can open by themselves when you use a certain app
+- **Ready-made presets**: normal, developer, streamer, gamer, music, office and creator
+- **Your look**: colour themes, moving effects behind the keys, and your own icons
+- **Your own code**, if you want it: small macros that can also run by themselves
 
-- **fifine**: D6, both versions
-- **Mirabox**: 293, 293V3, 293S, N3, N4, N4 Pro, M3, M18, XL, Mini
-- **Ajazz**: AKP153, AKP153E, AKP153R, AKP03, AKP03E, AKP03R
-- **Elgato**: Stream Deck (all versions), MK.2, XL, Mini, Neo, +, + XL, Pedal, and the 6, 15 and 32 key modules
-- **The same decks under other names**: Mars Gaming MSD-ONE and MSD-TWO, Mad Dog GK150K, Risemode Vision 01, Soomfon, TMICE, Womier D15,
-  MonstarDeck TS115, Exibel XF-A3503A, Streonor S15, Anko Shortcut Dock, TreasLin N3, Redragon SS-551
+## Switch to MacroKit
 
-**Another deck?** If it is built on Mirabox's, MacroKit says "unknown deck". Pick what it looks like under "settings".
+1. **Quit or uninstall the deck's own app.** Two apps drawing on one deck get in each other's way
+2. **Run the `Setup` exe** from the [download page](https://github.com/synthezizer/macrokit/releases/latest). It doesn't need an administrator, and .NET is inside.
+   Rather not install? The `Portable` exe is the whole app in one file
+3. **Windows may show "Windows protected your PC"**, because the exe is not signed. "More info" > "Run anyway" starts it
+4. **Click a key, then an action on the right.** Or drag an action onto a key. Ctrl+Z takes back the last key you replaced or cleared
+
+Closing the window keeps MacroKit running in the tray. Right-click the tray icon to quit.
+To have it ready every time, tick "start with windows" under "settings".
+
+## Does it work with my deck?
+
+**Only the fifine D6 (USB id 3142:0060) has been tested on real hardware.** The others follow published drivers and SDKs, but nobody has
+tried them with MacroKit yet. If you do, [tell me how it went](https://github.com/synthezizer/macrokit/issues).
+
+| Brand | Decks |
+| --- | --- |
+| **fifine** | D6, both versions |
+| **Mirabox** | 293, 293V3, 293S, N3, N4, N4 Pro, M3, M18, XL, Mini |
+| **Ajazz** | AKP153, AKP153E, AKP153R, AKP03, AKP03E, AKP03R |
+| **Same decks, other names** | Mars Gaming MSD-ONE and MSD-TWO, Mad Dog GK150K, Risemode Vision 01, Soomfon, TMICE, Womier D15, MonstarDeck TS115, Exibel XF-A3503A, Streonor S15, Anko Shortcut Dock, TreasLin N3, Redragon SS-551 |
+| **Elgato** | Stream Deck (all versions), MK.2, XL, Mini, Neo, +, + XL, Pedal, and the 6, 15 and 32 key modules |
+
+**Not in the list?** Many decks are a Mirabox inside. MacroKit then says "unknown deck": pick what it looks like under "settings".
+
+<details>
+<summary><b>What to know about some decks</b></summary>
 
 - Knobs and buttons without a screen are keys too. They are under the grid in the window: turn left, press, turn right
 - Every deck size has its own pages. A new size starts with a copy of yours, spread over more pages if it has fewer keys
@@ -34,39 +63,34 @@ has tried them with MacroKit yet.
 - Old decks (first AKP153 and 293, D6 with id 3142:0007) have no moving effects. Hold actions don't work on those, nor on the first AKP03 and N3
 - One deck at a time
 
-## Start
+</details>
 
-Download it from the [releases page](https://github.com/synthezizer/macrokit/releases/latest).
+## Guide
 
-1. Quit or uninstall the deck's own app. Two apps drawing on one deck get in each other's way
-2. Run the `Setup` exe. It installs for you only, so it doesn't ask for an administrator.
-   Rather not install? The `Portable` exe is the whole app in one file: put it where you want to keep it, and run it
-3. Windows may show "Windows protected your PC", because the exe is not signed. "More info" > "Run anyway" starts it
+<details>
+<summary><b>Keys and pages</b></summary>
 
-**Updates**: under "settings", "check now" looks for a new version, or tick "check every day". You press "install" yourself, nothing is
-installed without asking. It keeps your pages. The portable exe opens the download page instead: replace the exe with the new one.
+- **Tap, double tap and hold** are each optional. A key with a double tap runs its single tap a quarter second later, because it has to
+  wait for a possible second one
+- **Previous and next page** sit side by side in one corner of every page, so you can always get to the others. The first page only has
+  "next". Drag them to another corner if you like. They can only be removed if there is a single page. MacroKit puts them back if they
+  are missing, and moves the key that was there to another place
+- **"Mode" pages** are skipped by next and previous page. Open one with a "go to page" key, and leave it with its "back" key
 
-Click a key in the window, then an action on the right. Or drag an action onto a key. Ctrl+Z takes back the last key you replaced or cleared.
-Closing the window keeps MacroKit running in the tray;
-right-click the tray icon to quit.
-Every key can do three things, each optional: tap, double tap and hold. A key with a double tap
-runs its single tap a quarter second later, because it has to wait for a possible second one.
-A page marked "mode" is skipped by next and previous page: open it with a "go to page" key, leave it with "back to the page before". "Start with windows" is under "settings".
+</details>
 
-## Presets
+<details>
+<summary><b>Presets</b></summary>
 
 A preset is all your pages together. "presets" on the left of the window has ready-made ones: normal, developer, streamer, gamer,
 music, office and creator. Type a name and press "save" to keep your own pages as a preset.
 They use the apps you have installed. "use" replaces your pages, and "bring back my old pages" undoes that.
 "add to mine" keeps your pages and puts the new ones after them.
 
-## Page keys
+</details>
 
-Every page has "previous page" and "next page" side by side in one corner, so you can always get to the others. The first page only
-has "next". Drag them to another corner if you like. They can only be removed if there is a single page. MacroKit puts them back
-if they are missing, and moves the key that was there to another place. "Mode" pages have one "back" key instead.
-
-## Your own icons
+<details>
+<summary><b>Your own icons</b></summary>
 
 Under "look", "import icons". Your icons are drawn over the icon pack you picked, and the ones you didn't replace stay as they are.
 
@@ -93,7 +117,10 @@ left, top, width and height:
 Sheets from TexturePacker and Aseprite work with the JSON file they make. The names of all built-in icons are in the template's spec.
 Every set is a folder with PNG files in `%APPDATA%\MacroKit\icons`, so you can also share it or change it there. SVG files don't work yet.
 
-## Streaming
+</details>
+
+<details>
+<summary><b>Streaming with OBS</b></summary>
 
 Works with [OBS](https://obsproject.com) 28 or newer, installed the normal way (not the portable version). One time, in OBS:
 Tools > WebSocket Server Settings > tick "Enable WebSocket server" > OK. Then "add a stream page" under "settings" in MacroKit
@@ -108,7 +135,10 @@ makes a page with your own scenes on it. You can also pick the keys yourself, un
 MacroKit talks to OBS on your own PC only. It reads the port and password from OBS's settings and doesn't store them.
 In code: `scene gameplay`, `do go live`, and the values `live`, `recording` and `scene`.
 
-## Advanced: code your own keys
+</details>
+
+<details>
+<summary><b>Code your own keys</b></summary>
 
 Tick "advanced" under "settings" and a new action appears: "code a macro". "write code" opens a window with help and examples,
 and it tells you which line is wrong while you type. Code runs from top to bottom when you press the key:
@@ -145,6 +175,16 @@ end
 
 Code can do anything you can do on your PC. Only use code you understand, above all code from someone else. It is stored as plain text, so no passwords.
 
+</details>
+
+<details>
+<summary><b>Updates</b></summary>
+
+Under "settings", "check now" looks for a new version, or tick "check every day". Nothing is installed until you press "install", and your
+pages stay. The portable exe opens the download page instead: replace the exe with the new one.
+
+</details>
+
 ## Good to know
 
 - **Your layout** is in `%APPDATA%\MacroKit\deck.json`. "Type text" keys are stored there as plain text, so no passwords
@@ -164,7 +204,7 @@ Installed: uninstall MacroKit in Windows' settings, under "Installed apps". It a
 Portable: untick "start with windows", quit MacroKit, delete the exe and `%APPDATA%\MacroKit`.
 Windows unpacks a few parts of the exe into `%TEMP%\.net\MacroKit`; that folder can go too.
 
-## Build
+## Build it yourself
 
 Needs the .NET 10 SDK, either installed or unpacked into `.sdk\`.
 
@@ -175,6 +215,8 @@ Needs the .NET 10 SDK, either installed or unpacked into `.sdk\`.
 Icons: [Phosphor](https://phosphoricons.com) (MIT) and hand-drawn pixel icons.
 
 ## License
+
+MacroKit is unofficial: not made or endorsed by any of the brands named here.
 
 Copyright (c) 2026 MacroKit contributors
 
