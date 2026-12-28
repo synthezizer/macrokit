@@ -5,6 +5,8 @@
 A replacement for the slow, obnoxious control applications that come with most Stream Deck dupes.
 </p>
 
+<p align="center"><img src="docs/screenshot.png" width="800" alt="The MacroKit window: pages on the left, the deck's keys in the middle, actions on the right"></p>
+
 Most budget key decks are good hardware stuck with a bad app. So instead of fiddling with an app that opens a Chromium instance for each plugin, I made my own!
 - **No account, no telemetry, no plugin store.** Most of what you need already comes with the application! (open an issue ticket if you would like to request a new integration)
 - **Offline** until you turn on something that needs the internet
