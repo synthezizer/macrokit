@@ -5,15 +5,12 @@
 A replacement for the slow, obnoxious control applications that come with most Stream Deck dupes
 </p>
 
-Most budget key decks are good hardware stuck with a bad app. MacroKit replaces that app. It talks to the deck directly, so you don't
-need the maker's software at all.
-
-- **No account, no telemetry, no plugin store**
+Most budget key decks are good hardware stuck with a bad app. So instead of fiddling with an app that opens a Chromium instance for each plugin, I made my own!
+- **No account, no telemetry, no plugin store.** Most of what you need already comes with the application! (open an issue ticket if you would like to request a new intergration)
 - **Offline** until you switch something on that needs the internet
-- **One window**: click a key, pick what it does, done
 - **Quick keys**: MacroKit runs at high priority, so keys keep working while a game is busy
 
-**[Download MacroKit](https://github.com/synthezizer/macrokit/releases/latest)** for Windows 10 (2004 or newer) and Windows 11, 64-bit. Free and open source.
+**[Download MacroKit](https://github.com/synthezizer/macrokit/releases/latest)** for Windows 10 (2004 or newer) and Windows 11, 64-bit. FOSS for life!
 
 ## What it does
 
@@ -30,29 +27,28 @@ need the maker's software at all.
 
 ## Switch to MacroKit
 
-1. **Quit or uninstall the deck's own app.** Two apps drawing on one deck get in each other's way
-2. **Run the `Setup` exe** from the [download page](https://github.com/synthezizer/macrokit/releases/latest). It doesn't need an administrator, and .NET is inside.
+1. **Quit or uninstall the deck's own app.**
+2. **Run the `Setup` exe** from the [download page](https://github.com/synthezizer/macrokit/releases/latest). 
    Rather not install? The `Portable` exe is the whole app in one file
 3. **Windows may show "Windows protected your PC"**, because the exe is not signed. "More info" > "Run anyway" starts it
 4. **Click a key, then an action on the right.** Or drag an action onto a key. Ctrl+Z takes back the last key you replaced or cleared
 
-Closing the window keeps MacroKit running in the tray. Right-click the tray icon to quit.
-To have it ready every time, tick "start with windows" under "settings".
+Want it starting when you boot? Tick the "start with windows" button inside of the settings page!
 
 ## Does it work with my deck?
 
-**Only the fifine D6 (USB id 3142:0060) has been tested on real hardware.** The others follow published drivers and SDKs, but nobody has
-tried them with MacroKit yet. If you do, [tell me how it went](https://github.com/synthezizer/macrokit/issues).
+**I only tested the fifine D6 (USB id 3142:0060) since it's the only deck I own!** The others follow published drivers and SDKs, but nobody has
+tried them with MacroKit yet... If you do, [tell me how it went](https://github.com/synthezizer/macrokit/issues).
 
 | Brand | Decks |
 | --- | --- |
 | **fifine** | D6, both versions |
 | **Mirabox** | 293, 293V3, 293S, N3, N4, N4 Pro, M3, M18, XL, Mini |
 | **Ajazz** | AKP153, AKP153E, AKP153R, AKP03, AKP03E, AKP03R |
-| **Same decks, other names** | Mars Gaming MSD-ONE and MSD-TWO, Mad Dog GK150K, Risemode Vision 01, Soomfon, TMICE, Womier D15, MonstarDeck TS115, Exibel XF-A3503A, Streonor S15, Anko Shortcut Dock, TreasLin N3, Redragon SS-551 |
+| **Others** | Mars Gaming MSD-ONE and MSD-TWO, Mad Dog GK150K, Risemode Vision 01, Soomfon, TMICE, Womier D15, MonstarDeck TS115, Exibel XF-A3503A, Streonor S15, Anko Shortcut Dock, TreasLin N3, Redragon SS-551 |
 | **Elgato** | Stream Deck (all versions), MK.2, XL, Mini, Neo, +, + XL, Pedal, and the 6, 15 and 32 key modules |
 
-**Not in the list?** Many decks are a Mirabox inside. MacroKit then says "unknown deck": pick what it looks like under "settings".
+**Not in the list?** Many deck dupes share the same insides! (Mirabox). MacroKit then says "unknown deck": pick what it looks like under "settings".
 
 <details>
 <summary><b>What to know about some decks</b></summary>
