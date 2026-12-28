@@ -1,6 +1,11 @@
-<img src="src/Assets/logo.png" width="128" alt="MacroKit logo">
+<p align="center"><img src="src/Assets/logo.png" width="128" alt="MacroKit logo"></p>
 
-# MacroKit
+<h1 align="center">MacroKit</h1>
+
+<p align="center">
+  <!-- write your subtitle on the next line -->
+
+</p>
 
 A small offline app that runs LCD key decks directly: the fifine D6, Mirabox and Ajazz decks, Stream Decks and more.
 No account, no telemetry, no vendor software. Unofficial: not made or endorsed by any of these brands.
