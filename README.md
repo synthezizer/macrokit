@@ -1,7 +1,6 @@
 <p align="center"><img src="src/Assets/logo.png" width="128" alt="MacroKit logo"></p>
 
 <h1 align="center">MacroKit</h1>
-
 <p align="center">
 A replacement for the slow, obnoxious control applications that come with most Stream Deck dupes
 </p>
