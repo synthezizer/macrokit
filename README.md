@@ -2,7 +2,7 @@
 
 <h1 align="center">MacroKit</h1>
 <p align="center">
-A replacement for the slow, obnoxious control applications that come with most Stream Deck dupes
+A replacement for the slow, obnoxious control applications that come with most Stream Deck dupes.
 </p>
 
 Most budget key decks are good hardware stuck with a bad app. So instead of fiddling with an app that opens a Chromium instance for each plugin, I made my own!
