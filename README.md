@@ -6,32 +6,32 @@ A replacement for the slow, obnoxious control applications that come with most S
 </p>
 
 Most budget key decks are good hardware stuck with a bad app. So instead of fiddling with an app that opens a Chromium instance for each plugin, I made my own!
-- **No account, no telemetry, no plugin store.** Most of what you need already comes with the application! (open an issue ticket if you would like to request a new intergration)
-- **Offline** until you switch something on that needs the internet
-- **Quick keys**: MacroKit runs at high priority, so keys keep working while a game is busy
+- **No account, no telemetry, no plugin store.** Most of what you need already comes with the application! (open an issue ticket if you would like to request a new integration)
+- **Offline** until you turn on something that needs the internet
+- **Quick keys**: MacroKit runs at high priority, so your keys keep up even when a game is eating your PC
 
 **[Download MacroKit](https://github.com/synthezizer/macrokit/releases/latest)** for Windows 10 (2004 or newer) and Windows 11, 64-bit. FOSS for life!
 
 ## What it does
 
-- **Opens things**: apps, websites, files, folders and commands
-- **Controls your PC**: volume, microphone, hotkeys, typing text, screenshots, lock and sleep
-- **Shows things**: clock, timer, cpu and memory use
-- **Spotify**: play, skip, shuffle, volume, and what is playing right on the key
+- **Opens stuff**: apps, websites, files, folders and commands
+- **Controls your PC**: volume, mic, hotkeys, typing text, screenshots, lock and sleep
+- **Shows stuff**: clock, timer, CPU and memory use
+- **Spotify**: play, skip, shuffle, volume, and the song you're playing right on the key!
 - **OBS**: go live, record, save clips, switch scenes, mute
 - **Three actions per key**: tap, double tap and hold
 - **Pages** that can open by themselves when you use a certain app
-- **Ready-made presets**: normal, developer, streamer, gamer, music, office and creator
-- **Your look**: colour themes, moving effects behind the keys, and your own icons
-- **Your own code**, if you want it: small macros that can also run by themselves
+- **Presets** if you don't want to start from scratch: normal, developer, streamer, gamer, music, office and creator
+- **Your look**: color themes, moving effects behind the keys, and your own icons
+- **Your own code** (if you're into that): small macros that can even run by themselves
 
 ## Switch to MacroKit
 
 1. **Quit or uninstall the deck's own app.**
 2. **Run the `Setup` exe** from the [download page](https://github.com/synthezizer/macrokit/releases/latest). 
    Rather not install? The `Portable` exe is the whole app in one file
-3. **Windows may show "Windows protected your PC"**, because the exe is not signed. "More info" > "Run anyway" starts it
-4. **Click a key, then an action on the right.** Or drag an action onto a key. Ctrl+Z takes back the last key you replaced or cleared
+3. **Windows may show "Windows protected your PC"**, because I haven't signed the exe. Hit "More info" > "Run anyway"
+4. **Click a key, then an action on the right.** Or just drag an action onto a key. Messed up? Ctrl+Z brings back the last key you replaced or cleared
 
 Want it starting when you boot? Tick the "start with windows" button inside of the settings page!
 
@@ -53,10 +53,10 @@ tried them with MacroKit yet... If you do, [tell me how it went](https://github.
 <details>
 <summary><b>What to know about some decks</b></summary>
 
-- Knobs and buttons without a screen are keys too. They are under the grid in the window: turn left, press, turn right
-- Every deck size has its own pages. A new size starts with a copy of yours, spread over more pages if it has fewer keys
-- Not used yet: the touch strips of the Stream Deck + and N4, the small info screen of the Neo, and the lights of the M18
-- Old decks (first AKP153 and 293, D6 with id 3142:0007) have no moving effects. Hold actions don't work on those, nor on the first AKP03 and N3
+- Got knobs, or buttons without a screen? Those are keys too! They're under the grid in the window: turn left, press, turn right
+- Every deck size gets its own pages. A new size starts with a copy of yours, spread over more pages if it has fewer keys
+- Stuff I don't use yet: the touch strips on the Stream Deck + and N4, the small info screen on the Neo, and the lights on the M18
+- Older decks (first AKP153 and 293, D6 with id 3142:0007) don't get moving effects. Hold actions don't work on those either, or on the first AKP03 and N3
 - One deck at a time
 
 </details>
@@ -66,78 +66,82 @@ tried them with MacroKit yet... If you do, [tell me how it went](https://github.
 <details>
 <summary><b>Keys and pages</b></summary>
 
-- **Tap, double tap and hold** are each optional. A key with a double tap runs its single tap a quarter second later, because it has to
-  wait for a possible second one
-- **Previous and next page** sit side by side in one corner of every page, so you can always get to the others. The first page only has
-  "next". Drag them to another corner if you like. They can only be removed if there is a single page. MacroKit puts them back if they
-  are missing, and moves the key that was there to another place
-- **"Mode" pages** are skipped by next and previous page. Open one with a "go to page" key, and leave it with its "back" key
+- **Tap, double tap and hold** are all optional. If a key has a double tap, its single tap runs a quarter second later (it has to wait and
+  see if you tap again)
+- **Previous and next page** sit side by side in a corner of every page, so you never get stuck. The first page only has "next". Don't like
+  the corner? Drag them to another one! You can only remove them if you have a single page. If they go missing, MacroKit puts them back
+  and moves whatever key was there
+- **"Mode" pages** get skipped by next and previous page. Open one with a "go to page" key, and leave it with its "back" key
 
 </details>
 
 <details>
 <summary><b>Presets</b></summary>
 
-A preset is all your pages together. "presets" on the left of the window has ready-made ones: normal, developer, streamer, gamer,
-music, office and creator. Type a name and press "save" to keep your own pages as a preset.
-They use the apps you have installed. "use" replaces your pages, and "bring back my old pages" undoes that.
-"add to mine" keeps your pages and puts the new ones after them.
+A preset is all of your pages in one. Hit "presets" on the left and pick one: normal, developer, streamer, gamer, music, office or creator.
+They use the apps you already have installed.
+
+- **"use"** replaces your pages. Changed your mind? "bring back my old pages" undoes it
+- **"add to mine"** keeps your pages and puts the new ones after them
+- **Want to keep your own setup as a preset?** Type a name and hit "save"!
 
 </details>
 
 <details>
 <summary><b>Your own icons</b></summary>
 
-Under "look", "import icons". Your icons are drawn over the icon pack you picked, and the ones you didn't replace stay as they are.
+Go to "look", then "import icons". Yours go on top of the icon pack you picked, and anything you didn't replace stays the same.
 
-- **One by one**: click an icon and choose a picture for it. Or drop a picture from a folder on a key in the window, for that key only
-- **Sprite sheet**: one picture with all icons on it. "save template" gives you one to draw over, together with its spec.
-  Any other sheet works too: MacroKit guesses the size of the icons, and you click the ones that should replace a built-in icon
-- **Extra icons**, the ones that don't replace anything, are under "pick icon" on a key
-- **Colours**: in a grey icon, white and middle grey become the two colours of the theme. Icons with colours keep them if "full colour" is on
+- **One by one**: click an icon and pick a picture for it. Only want it on one key? Drop the picture right on that key!
+- **Sprite sheet**: one picture with all of your icons on it. "save template" gives you one to draw over, with its spec.
+  Already have a sheet? That works too! MacroKit guesses the icon size, and you click the ones that should replace a built-in icon
+- **Extra icons** (the ones that don't replace anything) are under "pick icon" on a key
+- **Colors**: if your icon is grey, the white and middle grey turn into your two theme colors. Icons with colors keep them if "full colour" is on
 
-**The spec** is a JSON file with the same name as the sheet, next to it (`mine.png` and `mine.json`). For icons in rows, name them
-from left to right, row by row, and use `""` to leave one out:
+**What's the spec?** A JSON file next to your sheet with the same name (`mine.png` and `mine.json`). If your icons are in rows, name them
+left to right, row by row, and use `""` to skip one:
 
 ```
 { "cell": 32, "gap": 0, "margin": 0, "transparent": "#ff00ff", "icons": ["play", "pause", "", "my-logo"] }
 ```
 
-Only `cell` and `icons` are needed. `"cell": [32, 48]` is for icons that are not square. For icons of different sizes, give
-left, top, width and height:
+You only need `cell` and `icons`. Icons not square? Use `"cell": [32, 48]`. All different sizes? Give each one its left, top, width and height:
 
 ```
 { "icons": { "play": [0, 0, 32, 32], "my-logo": [32, 0, 64, 64] } }
 ```
 
-Sheets from TexturePacker and Aseprite work with the JSON file they make. The names of all built-in icons are in the template's spec.
-Every set is a folder with PNG files in `%APPDATA%\MacroKit\icons`, so you can also share it or change it there. SVG files don't work yet.
+Sheets from TexturePacker and Aseprite work with the JSON they already make. The template's spec has the names of all the built-in icons.
+Each set is just a folder of PNGs in `%APPDATA%\MacroKit\icons`, so go ahead and share it or edit it there! No SVGs yet...
 
 </details>
 
 <details>
 <summary><b>Streaming with OBS</b></summary>
 
-Works with [OBS](https://obsproject.com) 28 or newer, installed the normal way (not the portable version). One time, in OBS:
-Tools > WebSocket Server Settings > tick "Enable WebSocket server" > OK. Then "add a stream page" under "settings" in MacroKit
-makes a page with your own scenes on it. You can also pick the keys yourself, under "stream":
+You need [OBS](https://obsproject.com) 28 or newer, installed the normal way (not the portable version). You only have to do this once:
 
-- **go live**: shows how long you are live. Press twice to start or end, so a slip of the finger does nothing
+1. In OBS, go to Tools > WebSocket Server Settings, tick "Enable WebSocket server" and hit OK
+2. In MacroKit, go to "settings" and hit "add a stream page". You get a page with your own scenes on it!
+
+Rather pick the keys yourself? They're under "stream":
+
+- **go live**: shows how long you've been live. You have to press it twice to start or end, so you can't do it by accident
 - **record**, **pause recording**, **virtual camera**
 - **save clip**: saves what just happened. Set up the replay buffer in OBS first (Settings > Output)
-- **switch scene**, **mute in obs**, **show / hide source**: click the name instead of typing it
-- **stream health**: how many frames never reached your viewers
+- **switch scene**, **mute in obs**, **show / hide source**: just click the name, no typing
+- **stream health**: how many frames never made it to your viewers
 
-MacroKit talks to OBS on your own PC only. It reads the port and password from OBS's settings and doesn't store them.
-In code: `scene gameplay`, `do go live`, and the values `live`, `recording` and `scene`.
+MacroKit only talks to OBS on your own PC. It reads the port and password from OBS's settings and doesn't store them.
+Using code? You've got `scene gameplay`, `do go live`, and the values `live`, `recording` and `scene`.
 
 </details>
 
 <details>
 <summary><b>Code your own keys</b></summary>
 
-Tick "advanced" under "settings" and a new action appears: "code a macro". "write code" opens a window with help and examples,
-and it tells you which line is wrong while you type. Code runs from top to bottom when you press the key:
+Tick "advanced" in the settings and you get a new action: "code a macro". Hit "write code" for a window with help and examples (it even
+tells you which line is wrong while you type!). Press the key, and your code runs from top to bottom:
 
 ```
 open spotify
@@ -148,7 +152,7 @@ if hour >= 22
 end
 ```
 
-A key can also work without being pressed, and show the result:
+Don't want to press anything? A key can run by itself and show you the result:
 
 ```
 every 1m
@@ -165,62 +169,65 @@ end
 - **Do**: `open`, `press`, `type`, `volume`, `mic`, `page`, `scene`, `effect`, `brightness`, `do` (any other action by its name), `run` (PowerShell)
 - **Show on the key**: `show`, `note`, `bar`, `icon`
 - **Decide and repeat**: `if`, `else`, `repeat`, `while`, `wait`, `stop`
-- **By itself**: `every 10s`, `when ...`, `at start`. These also run while another page is showing
-- **Remember**: `set count = count + 1`, `read x from <PowerShell>`. Values last until MacroKit closes or the code changes
-- **Stopping**: press the key again, or "stop running code" in the tray menu. Turning "advanced" off stops everything
+- **By itself**: `every 10s`, `when ...`, `at start`. These keep running even if you're on another page
+- **Remember**: `set count = count + 1`, `read x from <PowerShell>`. Values stick around until you close MacroKit or change the code
+- **Stopping**: press the key again, or hit "stop running code" in the tray menu. Turning "advanced" off stops everything
 
-Code can do anything you can do on your PC. Only use code you understand, above all code from someone else. It is stored as plain text, so no passwords.
+**Be careful!** Code can do anything you can do on your PC, so don't run code you don't understand (especially if someone else wrote it). It's also saved as plain text, so no passwords.
 
 </details>
 
 <details>
 <summary><b>Updates</b></summary>
 
-Under "settings", "check now" looks for a new version, or tick "check every day". Nothing is installed until you press "install", and your
-pages stay. The portable exe opens the download page instead: replace the exe with the new one.
+Hit "check now" in the settings, or tick "check every day" and forget about it. Nothing installs until you press "install", and your pages stay!
+Using the portable exe? You get the download page instead, so just swap the old exe for the new one.
 
 </details>
 
 ## Good to know
 
-- **Your layout** is in `%APPDATA%\MacroKit\deck.json`. "Type text" keys are stored there as plain text, so no passwords
-- **Network** is off until you switch something on. "Use the internet" asks the websites on your keys for their icons,
-  and Spotify for playlist covers. "Check every day" and "check now" ask GitHub for new versions. Nothing else. PowerShell in your own code can still go online if you tell it to
-- **Two MacroKits in Task Manager** is normal. The small one is a helper that starts MacroKit again if it crashes, at most 3 times
-  in 10 minutes. "End task" counts as a crash, so use "quit" in the tray menu: that stops both
-- **Priority**: MacroKit runs at high priority, so keys react at once while a game is busy. The moving effects run at low priority
-- **LED bar** (fifine D6): hold the LED button on the deck for 3 s to turn it off. Double click it to let MacroKit set the colour
-- **Top and bottom rows swapped?** Tick "rows are flipped" in settings
-- **Pictures turned or missing?** "wrong keys or pictures?" in settings lets you pick another kind of deck
-- **Problems?** Look at `error.log` and `deck.log` in `%APPDATA%\MacroKit`
+- **Where's my layout?** In `%APPDATA%\MacroKit\deck.json`. "Type text" keys are saved there as plain text, so don't put passwords in them!
+- **When does it go online?** Only when you tell it to. "Use the internet" gets icons from the websites on your keys, and playlist covers
+  from Spotify. "Check every day" and "check now" ask GitHub for new versions. That's it! (your own PowerShell code can still go online if you make it)
+- **Why are there two MacroKits in Task Manager?** The small one is a helper that restarts MacroKit if it crashes (3 times in 10 minutes at most).
+  "End task" counts as a crash, so use "quit" in the tray menu to stop both
+- **Will it slow down my game?** Your keys run at high priority so they react right away, but the moving effects run at low priority to stay out of the way
+- **LED bar too bright?** (fifine D6) Hold the LED button on the deck for 3 seconds to turn it off. Double click it to let MacroKit pick the color
+- **Top and bottom rows swapped?** Tick "rows are flipped" in the settings
+- **Pictures turned or missing?** Hit "wrong keys or pictures?" in the settings and pick another kind of deck
+- **Something broke?** Check `error.log` and `deck.log` in `%APPDATA%\MacroKit`, then [open an issue](https://github.com/synthezizer/macrokit/issues)
 
 ## Remove
 
-Installed: uninstall MacroKit in Windows' settings, under "Installed apps". It asks if your pages and settings should go too.
-Portable: untick "start with windows", quit MacroKit, delete the exe and `%APPDATA%\MacroKit`.
-Windows unpacks a few parts of the exe into `%TEMP%\.net\MacroKit`; that folder can go too.
+Sad to see you go...
+
+- **Used the `Setup` exe?** Uninstall it in Windows' settings, under "Installed apps". It asks if you want your pages and settings gone too
+- **Used the `Portable` exe?** Untick "start with windows", quit MacroKit, then delete the exe and `%APPDATA%\MacroKit`
+
+Windows also unpacks a few parts of the exe into `%TEMP%\.net\MacroKit`. You can delete that folder too.
 
 ## Build it yourself
 
-Needs the .NET 10 SDK, either installed or unpacked into `.sdk\`.
+You need the .NET 10 SDK, either installed or unpacked into `.sdk\`.
 
-- `build.ps1` builds into `app\` for your own PC
-- The code is in `src\`. `src\README.md` explains how it is laid out
-- `release.ps1` makes the installer and the portable exe, both with .NET inside, in `release\`. It also needs [Inno Setup 6](https://jrsoftware.org/isinfo.php)
+- `build.ps1` builds it into `app\` for your own PC
+- `release.ps1` makes the installer and the portable exe in `release\`. You also need [Inno Setup 6](https://jrsoftware.org/isinfo.php) for this one
+- The code is in `src\`. Want to know where everything is? Read `src\README.md`!
 
-Icons: [Phosphor](https://phosphoricons.com) (MIT) and hand-drawn pixel icons.
+The icons are from [Phosphor](https://phosphoricons.com) (MIT), plus some hand-drawn pixel ones.
 
 ## License
 
-MacroKit is unofficial: not made or endorsed by any of the brands named here.
+MacroKit is unofficial! None of the brands named here made it or endorse it.
 
 Copyright (c) 2026 MacroKit contributors
 
 This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with
 this file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-This goes for all files of MacroKit in this repository. In short: use it, change it and share it, also inside other software.
-If you hand out a version with changes to these files, share those changes under the same license. `LICENSE` has the full text.
-The source code is at https://github.com/synthezizer/macrokit.
+That covers all of MacroKit's files in this repo. In short: use it, change it, share it, even put it inside other software!
+Just share your changes to these files under the same license if you hand out your own version. The full text is in `LICENSE`,
+and the source code is at https://github.com/synthezizer/macrokit.
 
-The bundled .NET runtime and the icons have their own licenses, in `licenses.txt`.
+.NET and the icons have their own licenses, which are in `licenses.txt`.
