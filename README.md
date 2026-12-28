@@ -11,6 +11,8 @@ Most budget key decks are good hardware stuck with a bad app. So instead of fidd
 - **No account, no telemetry, no plugin store.** Most of what you need already comes with the application! (open an issue ticket if you would like to request a new integration)
 - **Offline** until you turn on something that needs the internet
 - **Quick keys**: MacroKit runs at high priority, so your keys keep up even when a game is eating your PC
+- **Fully customizable**: themes, moving effects, and your own icons. Add them one by one, or [drop in a whole sprite sheet](docs/sprite-sheets.md)!
+- **Code your own macros** in a tiny language that reads like English (if you're into that). [Here's how](docs/macros.md)
 
 **[Download MacroKit](https://github.com/synthezizer/macrokit/releases/latest)** for Windows 10 (2004 or newer) and Windows 11, 64-bit. FOSS for life!
 
@@ -92,6 +94,8 @@ They use the apps you already have installed.
 <details>
 <summary><b>Your own icons</b></summary>
 
+**Making a sprite sheet? [Here's a full tutorial](docs/sprite-sheets.md)**, with an example you can import.
+
 Go to "look", then "import icons". Yours go on top of the icon pack you picked, and anything you didn't replace stays the same.
 
 - **One by one**: click an icon and pick a picture for it. Only want it on one key? Drop the picture right on that key!
@@ -141,6 +145,8 @@ Using code? You've got `scene gameplay`, `do go live`, and the values `live`, `r
 
 <details>
 <summary><b>Code your own keys</b></summary>
+
+**Want every command? [Here's the full guide](docs/macros.md)**, with examples you can copy.
 
 Tick "advanced" in the settings and you get a new action: "code a macro". Hit "write code" for a window with help and examples (it even
 tells you which line is wrong while you type!). Press the key, and your code runs from top to bottom:
