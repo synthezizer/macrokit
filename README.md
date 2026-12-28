@@ -3,8 +3,7 @@
 <h1 align="center">MacroKit</h1>
 
 <p align="center">
-  <!-- write your subtitle on the next line -->
-
+A replacement for the slow, obnoxious control applications that come with most Stream Deck dupes
 </p>
 
 A small offline app that runs LCD key decks directly: the fifine D6, Mirabox and Ajazz decks, Stream Decks and more.
