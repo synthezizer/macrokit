@@ -1,0 +1,7 @@
+.sdk/
+app/
+dist/
+bin/
+obj/
+.inno/
+release/

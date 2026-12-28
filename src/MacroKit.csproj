@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>MacroKit</AssemblyName>
+    <RootNamespace>MacroKit</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>MacroKit</Product>
+    <AssemblyTitle>MacroKit</AssemblyTitle>
+    <Company>MacroKit</Company>
+    <Description>MacroKit, a small offline app for the fifine D6, Stream Decks and similar decks</Description>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <ApplicationIcon Condition="Exists('Assets/app.ico')">Assets/app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <TieredPGO>false</TieredPGO>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <NoWarn>CA1416;WFO0003</NoWarn>
+    <!-- where new versions come from, see Computer/Updates.cs -->
+    <ReleasesPage Condition="'$(ReleasesPage)' == ''">https://github.com/synthezizer/macrokit/releases</ReleasesPage>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="Releases" Value="$(ReleasesPage)" />
+  </ItemGroup>
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="7" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets/glyphs.txt" LogicalName="glyphs.txt" />
+    <EmbeddedResource Include="Assets/blocks.txt" LogicalName="blocks.txt" />
+    <EmbeddedResource Include="Assets/app.ico" LogicalName="app.ico" />
+  </ItemGroup>
+</Project>
